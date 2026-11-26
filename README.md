@@ -1,6 +1,6 @@
 # Práctica 26 de noviembre 2026
 
-Sitio web que muestra **"Hola mundo"** con letras grandes animadas usando [GSAP](https://gsap.com/).
+Sitio web que muestra **"Hola Fede"** con letras grandes animadas usando [GSAP](https://gsap.com/).
 
 ## Animaciones
 - **Entrada:** las letras caen girando con efecto rebote, una tras otra.
